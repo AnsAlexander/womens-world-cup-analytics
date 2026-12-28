@@ -75,6 +75,8 @@ One tournament is a limited sample. The models omit goalkeeper and defender loca
 
 Data: [StatsBomb Open Data](https://github.com/hudl/open-data), 2023 FIFA Women's World Cup (competition 72, season 107). Source code retrieves data from the provider; raw data files are not bundled.
 
-**Before public release:** Add the official StatsBomb logo from the [media pack](https://statsbomb.com/media-pack/) to this README and the notebook attribution section, as requested by the data provider. This draft contains the written attribution but not the official logo.
+<img src="statsbomb-logo.png" alt="Hudl StatsBomb official logo" width="300">
+
+Official Hudl StatsBomb logo supplied through the [StatsBomb media pack](https://statsbomb.com/media-pack/).
 
 Project developed and run in Google Colab by Ansley Alexander with AI-assisted coding and documentation support.
